@@ -1,0 +1,18 @@
+name: phoenix
+channels:
+  - defaults
+dependencies:
+  - python=3.10.18
+  - pip
+  - pip:
+      - numpy
+      - pandas
+      - scikit-learn
+# NOTE: torch is intentionally not listed above, since PyTorch's CUDA-specific
+# wheels require a custom index URL that conda's pip section cannot express
+# reliably across versions. After creating this environment, install PyTorch
+# separately:
+#
+#   conda env create -f environment.yml
+#   conda activate phoenix
+#   pip install torch==2.1.2 --index-url https://download.pytorch.org/whl/cu121
