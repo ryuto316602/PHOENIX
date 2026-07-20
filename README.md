@@ -7,6 +7,16 @@ This repository contains the implementation of the proposed PHOENIX
 framework only. Baseline models used for comparison in the paper
 (MLP, KAN, LSTM, GRU, Transformer, Mamba, baseline PINN) are not included.
 
+## Architecture
+
+<img width="6299" height="3031" alt="SMC_Model" src="https://github.com/user-attachments/assets/dc21b61a-f1c4-4d8f-99d2-b76405ca3fde" />
+
+PHOENIX decouples SOH estimation into three specialized experts — a Data
+Expert for high-fidelity fitting, a Monotonicity Expert for physics-
+consistent degradation, and a PDE Expert that computes physics residuals —
+integrated via a Gating Network that adaptively balances their outputs.
+
+
 ## Repository structure
 
 ```
